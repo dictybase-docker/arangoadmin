@@ -1,13 +1,13 @@
 module github.com/dictybase-docker/arangoadmin
 
-go 1.25.0
+go 1.26
 
 require (
 	github.com/IBM/fp-go/v2 v2.3.82
 	github.com/arangodb/go-driver v1.6.9
 	github.com/stretchr/testify v1.12.1
 	github.com/testcontainers/testcontainers-go/modules/arangodb v0.44.0
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.2
 )
 
 require (
